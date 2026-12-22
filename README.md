@@ -90,6 +90,16 @@ API key:
 qoder mcp add -s user --transport http aimlapi https://mcp.aimlapi.com/mcp -H 'Authorization: Bearer YOUR_AIMLAPI_API_KEY'
 ```
 
+## Orca
+
+Plugin (OAuth). Needs Orca 1.4.276 or newer.
+
+1. Open **Settings → Plugins** in Orca and install **AI/ML API**.
+2. Open **Settings → MCP servers**. Under **From plugins**, select **Sign in** next to `aimlapi` and sign in to your AI/ML API account. The plugin holds no key.
+3. Open the server's page to choose which agents and workspaces get it.
+
+To use an API key instead of the plugin, open **Settings → MCP servers → Add a server → Custom server**, paste `https://mcp.aimlapi.com/mcp`, and under **Edit details** add the header `Authorization: Bearer YOUR_AIMLAPI_API_KEY`.
+
 ## Cline and other clients
 
 Cline: see [llms-install.md](llms-install.md). Any client that supports remote Streamable HTTP MCP servers can use the URL above with either auth option.
@@ -145,6 +155,7 @@ Ask the agent to call `ping` (returns `pong`), then `account_balance`. Both are 
 | `.qoder-plugin/plugin.json`, `.mcp.json` | Qoder plugin (Claude Code also reads `.mcp.json`) |
 | `gemini-extension.json` | Gemini CLI extension |
 | `qwen-extension.json` | Qwen Code extension |
+| `orca-plugin.json` | Orca plugin |
 | `llms-install.md` | install steps for Cline and other agents |
 
 ## License
