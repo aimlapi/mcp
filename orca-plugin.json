@@ -1,0 +1,19 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "execution": "declarative",
+  "id": "aimlapi",
+  "name": "AI/ML API",
+  "version": "1.1.0",
+  "description": "Adds the AI/ML API hosted MCP server to the agents Orca launches. Sign in with your own AI/ML API account.",
+  "author": { "name": "AI/ML API", "url": "https://aimlapi.com" },
+  "repository": "https://github.com/aimlapi/mcp",
+  "license": "Apache-2.0",
+  "homepage": "https://aimlapi.com",
+  "engines": { "orca": ">=1.4.276" },
+  "contributes": {
+    "mcpServers": [
+      { "name": "aimlapi", "url": "https://mcp.aimlapi.com/mcp" }
+    ]
+  }
+}
