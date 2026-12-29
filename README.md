@@ -1,5 +1,7 @@
 # AI/ML API MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aimlapi-mcp-89e5c2bd/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aimlapi-mcp-89e5c2bd)
+
 Search, compare and call 10,000+ AI models and tools from your coding agent: chat, embeddings, image, video and audio generation, OCR, and Agent Tools such as web search and page extraction.
 
 This repository holds install manifests only. The server is hosted by AI/ML API; there is no server code here and nothing to build or run locally.
