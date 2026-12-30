@@ -1,0 +1,28 @@
+{
+  "name": "aimlapi-mcp",
+  "displayName": "AI/ML API MCP",
+  "description": "Access 10,000+ AI models and tools directly from Cursor through AI/ML API. Generate images and videos for your applications, create voiceovers, transcribe audio, extract text from documents, search the web, and explore AI models without leaving your development environment.",
+  "version": "1.0.0",
+  "author": {
+    "name": "AI/ML API",
+    "email": "help@aimlapi.com",
+    "url": "https://aimlapi.com"
+  },
+  "homepage": "https://docs.aimlapi.com/quickstart/mcp",
+  "repository": "https://github.com/aimlapi/mcp",
+  "license": "Apache-2.0",
+  "logo": "https://raw.githubusercontent.com/aimlapi/skills/main/assets/logo.png",
+  "keywords": [
+    "mcp",
+    "aimlapi",
+    "image-generation",
+    "video-generation",
+    "text-to-speech",
+    "speech-to-text",
+    "ocr",
+    "web-search",
+    "multimodal",
+    "ai-tools"
+  ],
+  "mcpServers": "./.mcp.json"
+}
